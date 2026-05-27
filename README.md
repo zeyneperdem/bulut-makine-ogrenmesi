@@ -1,5 +1,5 @@
 # bulut-makine-ogrenmesi
-# AWS Tabanlı E-Ticaret ve Yapay Zeka Canlı Tahmin API Mimarisi 🚀
+# AWS Tabanlı E-Ticaret ve Yapay Zeka Canlı Tahmin API Mimarisi 
 
 Bu proje, modern bulut bilişim mimarilerinde sıkça kullanılan yüksek erişilebilirlik, yük dengeleme, dinamik ölçeklenme ve **Yapay Zeka / Makine Öğrenmesi Modeli Dağıtımı (ML Model Deployment)** prensiplerine uygun olarak uçtan uca AWS (Amazon Web Services) üzerinde tasarlanmış canlı bir backend altyapısıdır.
 
